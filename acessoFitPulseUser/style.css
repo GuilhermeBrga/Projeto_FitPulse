@@ -1,0 +1,581 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+/*Começo do Header*/
+
+header {
+    background-color: #05121A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 0.5rem 6rem;
+    box-shadow: 0px 3px 5px #F24405;
+    width: 100%;
+}
+
+header .img-logo img {
+    width: 100px;
+    height: 60px;
+}
+
+header .info-user {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+    border-radius: 3rem;
+}
+
+header .info-user p {
+    color: #fdfdfd;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    padding-top: 1rem;
+}
+
+header .info-user img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 1030px) {
+    header {
+        padding: 0.5rem 3rem;
+    }
+
+    header .img-logo img {
+        width: 80px;
+        height: 60px;
+    }
+
+    header .info-user p {
+        display: none;
+    }
+
+    header .info-user img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/*Fim do Header*/
+
+/*Começo do Body*/
+
+main {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+main .opcoes-user {
+    box-shadow: 0px 3px 5px #F24405;
+    height: auto;
+    max-height: 100%;
+    width: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .informacoes-pessoais {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .opcoes-user .botao-opcao {
+    border: none;
+    margin-top: 2rem;
+    background-color: #fdfdfd;
+    width: 50%;
+    height: 2.5rem;
+    text-align: center;
+    border-radius: 0.4rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+main .opcoes-user .botao-opcao img {
+    width: 2rem;
+    height: 1.5rem;
+    padding-right: 0.5rem;
+    color: #F24405;
+    background: none;
+    padding-left: 0.5rem;
+}
+
+main .opcoes-user .botao-opcao.ativo {
+    background-color: #F24405;
+    color: #fdfdfd;
+    border: none;
+    outline: none;
+}
+
+main .opcoes-user .botao-opcao.ativo img {
+    filter: brightness(0) invert(1);
+}
+
+main .opcoes-user .botao-sair-user {
+    border: none;
+    margin-top: 2rem;
+    background-color: #fdfdfd;
+    width: 50%;
+    height: 2.5rem;
+    text-align: center;
+    border-radius: 0.4rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    outline: none;
+}
+
+main .opcoes-user .botao-sair-user img {
+    width: 2rem;
+    height: 1.5rem;
+    padding-right: 0.5rem;
+    color: #F24405;
+    background: none;
+    padding-left: 0.5rem;
+}
+
+main .opcoes-user .botao-ficar {
+    width: 45%;
+    border: none;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background-color: #F24405;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    color: #fdfdfd;
+}
+
+main .opcoes-user .botao-sair {
+    width: 45%;
+    border-color: #F24405;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+}
+
+main .opcoes-user .botao-sair a {
+    text-decoration: none;
+    color: #F24405;
+}
+
+@media screen and (max-width: 1241px) {
+    main {
+        flex-direction: column;
+    }
+
+    main .opcoes-user {
+        height: auto;
+        width: 100%;
+        align-items: center;
+        padding: 1rem 0;
+    }
+
+    main .opcoes-user .botao-opcao{
+        margin-top: 0.5rem;
+    }
+
+    main .opcoes-user .botao-sair-user{
+        margin-top: 0.5rem;
+    }
+}
+
+main section.inico-user {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+main section.inico-user .detalhes-user h2{
+    color: #05121A;
+    padding-top: 2rem;
+    font-weight: bold;
+}
+
+main section.inico-user .infos-gerais{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main section.inico-user .infos-gerais .produtos-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    margin-top: 2rem;
+}
+
+main section.inico-user .infos-gerais .produtos-container .box-produtos {
+    margin: 10px;
+    padding: 15px;
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 6rem;
+    width: 100%;
+    border: 2px solid #05121A;
+    margin-left: 3rem;
+    margin-bottom: 5rem;
+}
+
+main section.inico-user .infos-gerais .produtos-container .box-produtos h2{
+    font-weight: bold;
+    color: #05121A;
+}
+
+main section.inico-user .infos-gerais .produtos-container .box-produtos h4{
+    font-weight: bold;
+    color: #F24405;
+}
+
+main section.treinos-user {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+main section.treinos-user .anuncio-treinos h2{
+    color: #05121A;
+    padding-top: 2rem;
+    font-weight: bold;
+}
+
+main section.treinos-user .treinos-gerais{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    margin-top: 2rem;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container .box-produtos {
+    margin: 10px;
+    padding: 15px;
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 6rem;
+    width: 100%;
+    border: 2px solid #05121A;
+    margin-left: 3rem;
+    margin-bottom: 5rem;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container .box-produtos h2{
+    font-weight: bold;
+    color: #05121A;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container .box-produtos p{
+    font-weight: bold;
+    color: #F24405;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container .box-produtos .beneficio-item{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container .box-produtos .beneficio-item img{
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.5rem;
+}
+
+main section.treinos-user .treinos-gerais .produtos-container .box-produtos .treino-button button{
+    border: none;
+    background-color: #F24405;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fdfdfd;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+#modalVerTreino #tituloModalVerTreino {
+    font-weight: bold;
+    color: #05121A;
+}
+
+#modalVerTreino .tabela-treino-detalhe {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fdfdfd;
+    border: 2px solid #05121A;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#modalVerTreino .tabela-treino-detalhe th {
+    background-color: #05121A;
+    color: #fdfdfd;
+    padding: 0.75rem;
+    font-weight: bold;
+}
+
+#modalVerTreino .tabela-treino-detalhe td {
+    padding: 0.75rem;
+    color: #05121A;
+    border-top: 1px solid #05121A;
+    text-align: center;
+}
+
+main section.meus-planos {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+main section.meus-planos .anuncioPlanos h2{
+    color: #05121A;
+    padding-top: 2rem;
+    font-weight: bold;
+}
+
+main section.meus-planos .planos-gerais{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main section.meus-planos .planos-gerais .produtos-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    margin-top: 2rem;
+}
+
+main section.meus-planos .planos-gerais .produtos-container .box-produtos {
+    margin: 10px;
+    padding: 15px;
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 6rem;
+    width: 100%;
+    border: 2px solid #05121A;
+    margin-left: 3rem;
+    margin-bottom: 5rem;
+}
+
+main section.meus-planos .planos-gerais .produtos-container .box-produtos h2{
+    font-weight: bold;
+    color: #05121A;
+}
+
+main section.meus-planos .planos-gerais .produtos-container .box-produtos h4{
+    font-weight: bold;
+    color: #F24405;
+}
+
+main section.meus-planos .planos-gerais .produtos-container .box-produtos h3 {
+    font-size: 2rem;
+    position: relative;
+    display: inline-block;
+    margin: 0;
+    color: #F24405;
+}
+
+main section.meus-planos .planos-gerais .produtos-container .box-produtos h3 strong {
+    font-size: 1.2rem;
+    vertical-align: baseline;
+    font-weight: bold;
+}
+
+main section.meus-planos .mudar-plano-button {
+    margin-top: 1.5rem;
+}
+
+main section.meus-planos .planos-disponiveis {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+main section.meus-planos .planos-disponiveis .box-produtos {
+    margin: 10px;
+    padding: 15px;
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 6rem;
+    width: 100%;
+    max-width: 16rem;
+    border: 2px solid #05121A;
+}
+
+main section.meus-planos .planos-disponiveis .box-produtos h2{
+    font-weight: bold;
+    color: #05121A;
+}
+
+main section.meus-planos .planos-disponiveis .box-produtos h3 {
+    font-size: 2rem;
+    margin: 0;
+    color: #F24405;
+}
+
+main section.meus-planos .planos-disponiveis .box-produtos h3 strong {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+main section.meus-planos .planos-disponiveis .box-produtos .planos-button {
+    margin-top: 1rem;
+}
+
+main section.meus-planos .planos-disponiveis .box-produtos .planos-button button {
+    border: none;
+    cursor: pointer;
+    background-color: #F24405;
+    color: #fdfdfd;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+}
+
+main section.pagamentos-user {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+main section.pagamentos-user .anuncio-pagamentos h2{
+    color: #05121A;
+    padding-top: 2rem;
+    font-weight: bold;
+}
+
+main section.pagamentos-user .pagamentos-lista {
+    width: 100%;
+    max-width: 40rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    padding: 0 1rem;
+}
+
+main section.pagamentos-user .tabela-pagamentos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fdfdfd;
+    border: 2px solid #05121A;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+main section.pagamentos-user .tabela-pagamentos th {
+    background-color: #05121A;
+    color: #fdfdfd;
+    padding: 0.75rem;
+    font-weight: bold;
+}
+
+main section.pagamentos-user .tabela-pagamentos td {
+    padding: 0.75rem;
+    color: #05121A;
+    border-top: 1px solid #05121A;
+}
+
+main section.pagamentos-user .tabela-pagamentos .pagamento-pendente {
+    background-color: rgba(242, 68, 5, 0.08);
+}
+
+main section.pagamentos-user .tabela-pagamentos .botao-pagar {
+    border: none;
+    cursor: pointer;
+    background-color: #F24405;
+    color: #fdfdfd;
+    font-weight: bold;
+    padding: 0.4rem 1rem;
+    border-radius: 0.4rem;
+}
+
+main section.meu-cadastro {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+main section.meu-cadastro .anuncio-cadastro h2{
+    color: #05121A;
+    padding-top: 2rem;
+    font-weight: bold;
+}
+
+main section.meu-cadastro .cadastro-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+main section.meu-cadastro .cadastro-box {
+    background-color: #fdfdfd;
+    border: 2px solid #05121A;
+    border-radius: 10px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 30rem;
+    text-align: center;
+}
+
+/*Fim do Body*/

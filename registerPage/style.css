@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background-color: #fdfdfd;
+}
+
+.box-area{
+    width: 930px;
+}
+
+.botao-ficar {
+    border: none;
+    padding: 0.5rem 2rem;
+    background-color: #F24405;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    color: #fdfdfd;
+}
+
+.botao-ficar a {
+    text-decoration: none;
+    color: #fdfdfd;
+}
